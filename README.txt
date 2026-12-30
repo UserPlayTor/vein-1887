@@ -1,5 +1,5 @@
 VEIN 1887 - Chapters One, Two and Three
-An original story by Umbrilogue        Version 0.5.4
+An original story by Umbrilogue        Version 0.5.5
 
 HOW TO PLAY
 Unpack everything into one folder and keep the files together, then:
