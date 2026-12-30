@@ -9,6 +9,6 @@ The first start takes a little longer while the game prepares its graphics.
 
 CONTROLS (change them in Settings > Controls)
 WASD move, Shift run, mouse look, E or left click interact (hold when the ring appears), F flashlight,
-Tab objective, J papers, Esc pause. A few Chapter Three lines are subtitles only while their voices are recorded again.
+Tab objective, J papers, Esc pause. Three short shouts in Chapter Three have subtitles only.
 If the game does not run smoothly, choose a lower preset in Settings > Graphics.
 Best with headphones, in the dark.
