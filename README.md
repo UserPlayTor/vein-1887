@@ -4,7 +4,7 @@ A first-person psychological horror game by **Umbrilogue**. Version 0.5.1: Chapt
 
 ## Download and play
 
-1. Click the green **Code** button above, then **Download ZIP** (about 1.4 GB).
+1. Click the green **Code** button above, then **Download ZIP** (about 1 GB).
 2. Unzip it and keep all the files together in one folder.
 3. **Windows:** open `Vein1887.exe`. If Windows shows a blue warning, choose *More info*, then *Run anyway*. The game is not signed.
    **Linux:** open `Vein1887.x86_64` (first run: `chmod +x Vein1887.x86_64`).
