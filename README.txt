@@ -1,5 +1,5 @@
-VEIN 1887 - Chapters One, Two and Three
-An original story by Umbrilogue        Version 0.5.5
+VEIN 1887 - Chapters One to Four
+An original story by Umbrilogue        Version 0.6.0
 
 HOW TO PLAY
 Unpack everything into one folder and keep the files together, then:
@@ -9,6 +9,7 @@ The first start takes a little longer while the game prepares its graphics.
 
 CONTROLS (change them in Settings > Controls)
 WASD move, Shift run, mouse look, E or left click interact (hold when the ring appears), F flashlight,
-Tab objective, J papers, Esc pause. Three short shouts in Chapter Three have subtitles only.
+Tab objective, J papers, Esc pause. Chapter Four: C crouch, G throw a bottle, hold Shift while hiding to hold your breath. Three short shouts in Chapter Three have subtitles only.
 If the game does not run smoothly, choose a lower preset in Settings > Graphics.
+The difficulty of the hunt is in Settings > Game.
 Best with headphones, in the dark.
