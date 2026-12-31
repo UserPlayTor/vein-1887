@@ -1,10 +1,10 @@
 {
- "version": "0.7.4",
+ "version": "0.7.5",
  "notes": [
-  "Chapter Three: the houses, church, infirmary and office have new walls, floors and warm, natural light",
-  "Doors can be closed again, and loose papers and photographs can be read",
-  "Ethan no longer slides on stairs",
-  "The miners' memorial in front of the church has been rebuilt"
+  "Chapter Three: the steps of the church, the mine office and the houses no longer jerk or slide Ethan",
+  "Stepping over sills and ledges is smooth in every chapter",
+  "The book stand, the register and the hymn board in the church are where they belong",
+  "Gaps closed in the pews, the notice board and other furniture"
  ],
  "files": {
   "CREDITS.txt": {
@@ -13,7 +13,7 @@
   },
   "README.txt": {
    "size": 858,
-   "sha256": "d123e00cc80f1c6f26f400dde4a1d46eaa8ea5e8359af59ec9c38d5894b0b535"
+   "sha256": "836d16494dacde65550967ab94a4beb1b96dc223d3cd23dd21f57cd5b9989358"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -50,6 +50,10 @@
   "Vein1887-data17.pck": {
    "size": 20882836,
    "sha256": "a70eb9cfc602e095f0f1f3e9808ff7d48ce69d65439eaa67716197e2ca7f4274"
+  },
+  "Vein1887-data18.pck": {
+   "size": 80960,
+   "sha256": "c67bd04e9c4df295e1c20aa0f1a1351c13ccb2264bf041d745b95a26c1598277"
   },
   "Vein1887-data2.pck": {
    "size": 95576360,
@@ -92,8 +96,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9113784,
-   "sha256": "2be6e87e86ca9df8eb0298762e78571d641711cea700e2ab9ad524f9e7f97073"
+   "size": 9110968,
+   "sha256": "0644fc7ef080837fcf3d654205a1bfc082f7e4125f41ce2316ad24dbbb91eb0e"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
