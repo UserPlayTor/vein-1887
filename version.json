@@ -1,21 +1,17 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "notes": [
-  "New main menu with a save list, a chapters page and updates",
-  "Real rock falls, minecarts, tools and papers",
-  "The way out of the mine, the fan brake and the mine timbers rebuilt",
-  "Houses: doors, back steps and sunlight fixed",
-  "Ethan holds his flashlight properly, new breath, clocks and glass",
-  "Runs lighter, above all in Harrow Camp"
+  "Chapter One: Ethan now speaks with Umbrilogue's own voice",
+  "Subtitles in Chapter One follow the new lines"
  ],
  "files": {
   "CREDITS.txt": {
-   "size": 1260,
-   "sha256": "6547490101c96dbb4d06241af2f59af7602ea543b8784380af7cf84bf5cc9e3a"
+   "size": 1323,
+   "sha256": "02de474e55b3199078d1e56707eb7f889130ec1c4bcf1362ba07b93755251b2e"
   },
   "README.txt": {
    "size": 858,
-   "sha256": "81eda82ea53a0f15349997e940351dfef3cfc4ff259c7ea21c0eb1297866e2f4"
+   "sha256": "e81a6514a76757c1990697f9cc506c9fdf3620f72efae88cfa5fc586fb7183e3"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -82,16 +78,16 @@
    "sha256": "dfbb35fdee40ba87516513488af15aca02562a186dc872fdc131742c7292eb15"
   },
   "Vein1887-voices2.pck": {
-   "size": 22705620,
-   "sha256": "f4860fbd11ab6a07b2b3b887cbf7b41f7ff95a81a18bc9e81a7817d2ef91c9da"
+   "size": 24271248,
+   "sha256": "1b8d84d4eec97a9096ed9dcc8fa775fac1181f9e42e3a7fb55225b1ccd0eedee"
   },
   "Vein1887.exe": {
    "size": 104544768,
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9100008,
-   "sha256": "22ed83851a377e39c6674113f016880ab527746223960ceb6abd34c5fdf12183"
+   "size": 9100056,
+   "sha256": "f6101fc20e727d6193528ebbf158af19fa82d509544094439ce2aac525bb05da"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
