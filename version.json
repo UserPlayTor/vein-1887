@@ -1,8 +1,9 @@
 {
- "version": "0.7.1",
+ "version": "0.7.2",
  "notes": [
-  "Chapter One: Ethan now speaks with Umbrilogue's own voice",
-  "Subtitles in Chapter One follow the new lines"
+  "Voices are much louder and clearer, and the scene steps back while Ethan speaks",
+  "Pausing now stops everything: sound, subtitles, timers, rain",
+  "Chapter One: Ethan speaks with Umbrilogue's own voice, subtitles follow"
  ],
  "files": {
   "CREDITS.txt": {
@@ -11,7 +12,7 @@
   },
   "README.txt": {
    "size": 858,
-   "sha256": "e81a6514a76757c1990697f9cc506c9fdf3620f72efae88cfa5fc586fb7183e3"
+   "sha256": "1d7edef5e7233df0ed1afc0745685999d85ce70b9799cb8450b7054ad9221e43"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -86,8 +87,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9100056,
-   "sha256": "f6101fc20e727d6193528ebbf158af19fa82d509544094439ce2aac525bb05da"
+   "size": 9101000,
+   "sha256": "9d056b1d0c6fa45bb560b7a204b9f2129bc148a0820459d8b3b744f901d7a330"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
