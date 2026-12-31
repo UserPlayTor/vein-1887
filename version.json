@@ -1,18 +1,18 @@
 {
- "version": "0.7.2",
+ "version": "0.7.3",
  "notes": [
-  "Voices are much louder and clearer, and the scene steps back while Ethan speaks",
-  "Pausing now stops everything: sound, subtitles, timers, rain",
-  "Chapter One: Ethan speaks with Umbrilogue's own voice, subtitles follow"
+  "Chapter Two: Ethan now speaks with Umbrilogue's own voice too",
+  "Subtitles in Chapter Two follow the new lines",
+  "Louder voices, and a pause that stops everything"
  ],
  "files": {
   "CREDITS.txt": {
-   "size": 1323,
-   "sha256": "02de474e55b3199078d1e56707eb7f889130ec1c4bcf1362ba07b93755251b2e"
+   "size": 1366,
+   "sha256": "4906b19e135cc9ab20d4a1fdc657156799d1b90a73788b6db8a24a50a3774d06"
   },
   "README.txt": {
    "size": 858,
-   "sha256": "1d7edef5e7233df0ed1afc0745685999d85ce70b9799cb8450b7054ad9221e43"
+   "sha256": "2fb8991e2d4801ef6396dd2b08405a02b0d3a30f955d42f2c1c85c9f40baca17"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -79,16 +79,16 @@
    "sha256": "dfbb35fdee40ba87516513488af15aca02562a186dc872fdc131742c7292eb15"
   },
   "Vein1887-voices2.pck": {
-   "size": 24271248,
-   "sha256": "1b8d84d4eec97a9096ed9dcc8fa775fac1181f9e42e3a7fb55225b1ccd0eedee"
+   "size": 27781740,
+   "sha256": "befeb10236faa6f01e795181fc44980dc7ebe4ea4fdc241f3638ef6e68765dca"
   },
   "Vein1887.exe": {
    "size": 104544768,
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9101000,
-   "sha256": "9d056b1d0c6fa45bb560b7a204b9f2129bc148a0820459d8b3b744f901d7a330"
+   "size": 9101032,
+   "sha256": "33791682ebf16f61eb8da10d792a5ced5a79eb353651fe7bd42a6bfc149ffbf4"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
