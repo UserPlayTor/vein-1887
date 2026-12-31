@@ -1,9 +1,10 @@
 {
- "version": "0.7.3",
+ "version": "0.7.4",
  "notes": [
-  "Chapter Two: Ethan now speaks with Umbrilogue's own voice too",
-  "Subtitles in Chapter Two follow the new lines",
-  "Louder voices, and a pause that stops everything"
+  "Chapter Three: the houses, church, infirmary and office have new walls, floors and warm, natural light",
+  "Doors can be closed again, and loose papers and photographs can be read",
+  "Ethan no longer slides on stairs",
+  "The miners' memorial in front of the church has been rebuilt"
  ],
  "files": {
   "CREDITS.txt": {
@@ -12,7 +13,7 @@
   },
   "README.txt": {
    "size": 858,
-   "sha256": "2fb8991e2d4801ef6396dd2b08405a02b0d3a30f955d42f2c1c85c9f40baca17"
+   "sha256": "d123e00cc80f1c6f26f400dde4a1d46eaa8ea5e8359af59ec9c38d5894b0b535"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -45,6 +46,10 @@
   "Vein1887-data16.pck": {
    "size": 95632364,
    "sha256": "4d94bef7fe6f23412e793538ef545c757909aae0370d055dce7353ffaeedabe2"
+  },
+  "Vein1887-data17.pck": {
+   "size": 20882836,
+   "sha256": "a70eb9cfc602e095f0f1f3e9808ff7d48ce69d65439eaa67716197e2ca7f4274"
   },
   "Vein1887-data2.pck": {
    "size": 95576360,
@@ -87,8 +92,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9101032,
-   "sha256": "33791682ebf16f61eb8da10d792a5ced5a79eb353651fe7bd42a6bfc149ffbf4"
+   "size": 9113784,
+   "sha256": "2be6e87e86ca9df8eb0298762e78571d641711cea700e2ab9ad524f9e7f97073"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
