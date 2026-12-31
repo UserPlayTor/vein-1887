@@ -3,7 +3,7 @@ VEIN 1887 - CREDITS
 Story and direction: Umbrilogue
 Engine: Godot Engine 4.8, (c) Juan Linietsky, Ariel Manzur and contributors. MIT License, godotengine.org/license
 
-Scanned models and materials: Poly Haven (polyhaven.com), CC0
+Scanned models and materials: Poly Haven (polyhaven.com), CC0: furniture, tools, lamps, clocks, crates, barrels, pipes, rocks, plants and more
 Sound recordings, rain and thunder included: OpenGameArt.org, all CC0, by Emerald Eel Entertainment, Raassh, qubodup, Tsorthan Grove, MedicineStorm,
 Snabisch, pixelkitty, Gena Sealov, estevinho, LitmusDragon, NeoStrider, Pixels67, TinyWorlds, Barina, supergamez2014, bonder, PFNienow, HaelDB,
 CG Goldn, aryansihan2004 and others
@@ -15,4 +15,3 @@ Special Elite, Homemade Apple (Apache License 2.0)
 
 People: MakeHuman / MPFB (makehumancommunity.org), body, skins, hair and clothes, CC0;
 ankle boots and flats by toigo (CC0)
-Chapter Three materials and forest floor models: Poly Haven (polyhaven.com), CC0
