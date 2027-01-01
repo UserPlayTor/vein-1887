@@ -1,6 +1,6 @@
 # Vein 1887
 
-A first-person psychological horror game by **Umbrilogue**. Version 0.8.0: Chapters One to Five.
+A first-person psychological horror game by **Umbrilogue**. Version 0.9.0: Chapters One to Five.
 
 ## Download and play
 
@@ -26,6 +26,6 @@ The difficulty of the hunt is in *Settings > Game*.
 
 **Updating?** From 0.7.0 on, the game does it for you: choose *Check for Updates* in the main menu. From 0.6.1 or 0.6.0: replace `Vein1887.pck` and `Vein1887-voices2.pck`, and add `Vein1887-data16.pck`. From 0.5.5: also replace `Vein1887-voices2.pck` and add `Vein1887-data15.pck`. Your saves are kept.
 
-If it does not run smoothly, choose a lower preset in *Settings > Graphics*.
+If it does not run smoothly, choose a lower preset in *Settings > Graphics*, or turn on *Frame generation* in *Settings > Performance*.
 
 *Contains disturbing themes, darkness and sudden sounds.*

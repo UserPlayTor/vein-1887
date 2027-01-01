@@ -1,9 +1,10 @@
 {
- "version": "0.8.0",
+ "version": "0.9.0",
  "notes": [
-  "Chapter Five: The Mimic. Nine new scenes, fully voiced. Find a way out with Noah, and be careful whose voice you answer",
-  "Chapters Three, Four and Five now follow each other without going back to the menu",
-  "Voices are quieter in every chapter, so footsteps, wind and the mine can be heard around them"
+  "Frame generation, 2x to 4x, on any graphics card. Find it in Settings, Performance",
+  "New settings: FSR 1.0 and 2.2 with quality modes, sharpening, more anti-aliasing, anisotropic filtering, an Ultra preset and a frame counter",
+  "The small cutscenes in Chapters Three, Four and Five are gone. Ethan speaks while you keep playing",
+  "Richer trees and colours, and a colour slider in Settings, Display"
  ],
  "files": {
   "CREDITS.txt": {
@@ -12,7 +13,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "1eaf9ad6a656779189b2b70b150313972032af5a3bbc51802befa290a4de9d8d"
+   "sha256": "4969d09494c4880643a39aa78d959807e7f96dd45a9fffa722fbbb5b011777da"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -99,8 +100,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9300116,
-   "sha256": "3275fbb3b78b04267ff247aec7cb94b3dee36d4c0111e5a86b8c97678e602186"
+   "size": 9327928,
+   "sha256": "a3e7e2085d9c6ae5ed35eb443a9bb52c544bf7261aac4a9f3d261809ed7bef08"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
