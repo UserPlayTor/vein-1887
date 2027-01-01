@@ -1,8 +1,8 @@
 {
- "version": "0.9.2",
+ "version": "0.9.3",
  "notes": [
-  "The safe in the company office works properly. Press E to lean in, turn the dials with A and D, change dial with W and S, pull the handle with E.",
-  "The office key behind the shed is a real key, lying on the crate with the other things.",
+  "Comparison pictures in the settings. Choose an option and see the difference on the same spot in the game, with a line you can move. Press V to see it on the full screen.",
+  "The safe in the company office works properly, and the office key lies on the crate behind the shed.",
   "Also new since 0.9.0, if you skipped a version: a new ending for Chapter Two, a rebuilt infirmary and drawing puzzle, buildings with their own look, and many fixes in Chapter Three."
  ],
  "files": {
@@ -12,7 +12,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "0d200632301e1a6f185bd4e457f3dcff80f0c6f7788f202f05716b24fcd46320"
+   "sha256": "565f22f480c84e8008063e27b3b1819b693ab2c4b1d419009562feab576af94a"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -70,6 +70,10 @@
    "size": 57388,
    "sha256": "1f8f32acda84ada4a0e022c463ed6ec5576400b3880d330e480d1c84f38da345"
   },
+  "Vein1887-data22.pck": {
+   "size": 53916652,
+   "sha256": "7110c75a26ef22b95bd2ae017daa86f1349ba7f6e97c2d55a590af01e6bc0c1b"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -108,7 +112,7 @@
   },
   "Vein1887.pck": {
    "size": 9350088,
-   "sha256": "7195051d1d1e9c34cddf3818d077e65a0879ebf6bf6fd9983d0d9779c6014caa"
+   "sha256": "e2a3b66f64d17cf5a325796ecfa2fb9c6786d4b56afa8e2b0085de35fe4807eb"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
