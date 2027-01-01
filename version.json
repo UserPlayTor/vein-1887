@@ -1,9 +1,10 @@
 {
- "version": "0.9.3",
+ "version": "0.9.4",
  "notes": [
-  "Comparison pictures in the settings. Choose an option and see the difference on the same spot in the game, with a line you can move. Press V to see it on the full screen.",
-  "The safe in the company office works properly, and the office key lies on the crate behind the shed.",
-  "Also new since 0.9.0, if you skipped a version: a new ending for Chapter Two, a rebuilt infirmary and drawing puzzle, buildings with their own look, and many fixes in Chapter Three."
+  "Chapter Four: the first meeting with the creature always starts now, even if you run through the gate at once.",
+  "Chapter Four: the creature comes right up to the cage, and the objectives say more clearly where the cage, the pin and the bell are.",
+  "A few story moments in Chapters Two to Four are easier to reach.",
+  "New in 0.9.3: comparison pictures in the settings. The safe and the office key in Chapter Three work properly."
  ],
  "files": {
   "CREDITS.txt": {
@@ -12,7 +13,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "565f22f480c84e8008063e27b3b1819b693ab2c4b1d419009562feab576af94a"
+   "sha256": "d6fac53f0a7cb9ff98d324d13ac1ac5763764f65adb4991e70d60c7ca9278efa"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -111,8 +112,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9350088,
-   "sha256": "e2a3b66f64d17cf5a325796ecfa2fb9c6786d4b56afa8e2b0085de35fe4807eb"
+   "size": 9350840,
+   "sha256": "df75bab4d3b3a7be294c088802f0c143937b47724b317a05c95bce09f173be34"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
