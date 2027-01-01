@@ -1,10 +1,12 @@
 {
- "version": "0.9.4",
+ "version": "0.9.5",
  "notes": [
-  "Chapter Four: the first meeting with the creature always starts now, even if you run through the gate at once.",
-  "Chapter Four: the creature comes right up to the cage, and the objectives say more clearly where the cage, the pin and the bell are.",
-  "A few story moments in Chapters Two to Four are easier to reach.",
-  "New in 0.9.3: comparison pictures in the settings. The safe and the office key in Chapter Three work properly."
+  "The creature in the mine moves in a completely new way: low on all fours, still, then suddenly fast, and up to its full height when it listens or takes hold of you.",
+  "Chapter Four: the cage scene is rebuilt, it can no longer get stuck on the way to you. Signs hang over the doors and the way to the cage, and your objective comes back by itself if you are lost.",
+  "Bolts slide back and move with their doors. Noah walks with you in Chapter Five and comes to fetch you if you stay behind.",
+  "Chapter Five: a ladder leads out of the flooded hole, and no hiding place puts you inside the wall any more.",
+  "Chapter One: the ending only starts in front of the mine, where you can see it.",
+  "Flickering walls and door frames where two surfaces lay on top of each other are fixed."
  ],
  "files": {
   "CREDITS.txt": {
@@ -13,7 +15,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "d6fac53f0a7cb9ff98d324d13ac1ac5763764f65adb4991e70d60c7ca9278efa"
+   "sha256": "7db8ce8fd313f1b4e9afa21e908ae57f8789163bc0d6133e8eabdf7b123221c2"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -75,6 +77,10 @@
    "size": 53916652,
    "sha256": "7110c75a26ef22b95bd2ae017daa86f1349ba7f6e97c2d55a590af01e6bc0c1b"
   },
+  "Vein1887-data23.pck": {
+   "size": 1438480,
+   "sha256": "71912dbc38a27e6792dd955be2590692797c6e079e27a2c7bba04d012d849c20"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -112,8 +118,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9350840,
-   "sha256": "df75bab4d3b3a7be294c088802f0c143937b47724b317a05c95bce09f173be34"
+   "size": 9363864,
+   "sha256": "20767252198a86353a01817d2d139ad114c96aac075f14d4a60f84fd01794795"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
