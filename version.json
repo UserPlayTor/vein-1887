@@ -1,10 +1,9 @@
 {
- "version": "0.7.5",
+ "version": "0.8.0",
  "notes": [
-  "Chapter Three: the steps of the church, the mine office and the houses no longer jerk or slide Ethan",
-  "Stepping over sills and ledges is smooth in every chapter",
-  "The book stand, the register and the hymn board in the church are where they belong",
-  "Gaps closed in the pews, the notice board and other furniture"
+  "Chapter Five: The Mimic. Nine new scenes, fully voiced. Find a way out with Noah, and be careful whose voice you answer",
+  "Chapters Three, Four and Five now follow each other without going back to the menu",
+  "Voices are quieter in every chapter, so footsteps, wind and the mine can be heard around them"
  ],
  "files": {
   "CREDITS.txt": {
@@ -12,8 +11,8 @@
    "sha256": "4906b19e135cc9ab20d4a1fdc657156799d1b90a73788b6db8a24a50a3774d06"
   },
   "README.txt": {
-   "size": 858,
-   "sha256": "836d16494dacde65550967ab94a4beb1b96dc223d3cd23dd21f57cd5b9989358"
+   "size": 868,
+   "sha256": "1eaf9ad6a656779189b2b70b150313972032af5a3bbc51802befa290a4de9d8d"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -54,6 +53,10 @@
   "Vein1887-data18.pck": {
    "size": 80960,
    "sha256": "c67bd04e9c4df295e1c20aa0f1a1351c13ccb2264bf041d745b95a26c1598277"
+  },
+  "Vein1887-data19.pck": {
+   "size": 10661888,
+   "sha256": "ca1102cae041adc102dc928357580743e3009cc8138b6f15ef9afcf427794f2c"
   },
   "Vein1887-data2.pck": {
    "size": 95576360,
@@ -96,8 +99,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9110968,
-   "sha256": "0644fc7ef080837fcf3d654205a1bfc082f7e4125f41ce2316ad24dbbb91eb0e"
+   "size": 9300116,
+   "sha256": "3275fbb3b78b04267ff247aec7cb94b3dee36d4c0111e5a86b8c97678e602186"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
