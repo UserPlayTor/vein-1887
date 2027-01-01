@@ -1,16 +1,9 @@
 {
- "version": "0.9.1",
+ "version": "0.9.2",
  "notes": [
-  "Chapter Two: the small cutscenes, forced turns and cuts to faces are gone. You keep control.",
-  "Chapter Two has a new ending that shows how Ethan ends up where Chapter Three begins.",
-  "The infirmary is rebuilt: tiled rooms, a real ward, a doctor's office, a records room, and signs on the doors.",
-  "The drawing puzzle in the infirmary is rebuilt. Aim anywhere at the light box, then turn each sheet with the mouse or A and D.",
-  "Every building in the settlement now has its own shape, colours and sign. The company office has its pay window, the store its awnings.",
-  "The trap door in the church opens properly onto a real way down, the rug lies over it, and the crypt has its opening above the ladder.",
-  "The key in the crypt is a key, the pit under the grate has walls, and misplaced things were put right.",
-  "The rockfalls in the mine close the tunnel completely.",
-  "Wooden rails no longer run across doorways. Door gaps in the houses are closed and the mirror hangs where it should.",
-  "The distant forest has a more natural green."
+  "The safe in the company office works properly. Press E to lean in, turn the dials with A and D, change dial with W and S, pull the handle with E.",
+  "The office key behind the shed is a real key, lying on the crate with the other things.",
+  "Also new since 0.9.0, if you skipped a version: a new ending for Chapter Two, a rebuilt infirmary and drawing puzzle, buildings with their own look, and many fixes in Chapter Three."
  ],
  "files": {
   "CREDITS.txt": {
@@ -19,7 +12,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "3db6af73a6e45071264c1cbf47aa7cc01a2ec3bc79d13f3f38e4a2c49a6bdf3b"
+   "sha256": "0d200632301e1a6f185bd4e457f3dcff80f0c6f7788f202f05716b24fcd46320"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -73,6 +66,10 @@
    "size": 14706724,
    "sha256": "3cc34f1f9bcf66383a910a839f374ee71605d8912fed0ae810173b06723b763d"
   },
+  "Vein1887-data21.pck": {
+   "size": 57388,
+   "sha256": "1f8f32acda84ada4a0e022c463ed6ec5576400b3880d330e480d1c84f38da345"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -110,8 +107,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9347736,
-   "sha256": "fd13739e4e90a34b9c54fa5e304f67512c51b6127c824ad8ba31c2e090da353b"
+   "size": 9350088,
+   "sha256": "7195051d1d1e9c34cddf3818d077e65a0879ebf6bf6fd9983d0d9779c6014caa"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
