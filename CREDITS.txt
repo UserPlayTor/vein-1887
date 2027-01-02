@@ -5,9 +5,9 @@ Scanned models and materials: Poly Haven (polyhaven.com), CC0: furniture, tools,
 Sound recordings, rain and thunder included: OpenGameArt.org, all CC0, by Emerald Eel Entertainment, Raassh, qubodup, Tsorthan Grove, MedicineStorm,
 Snabisch, pixelkitty, Gena Sealov, estevinho, LitmusDragon, NeoStrider, Pixels67, TinyWorlds, Barina, supergamez2014, bonder, PFNienow, HaelDB,
 CG Goldn, aryansihan2004 and others
-Voice of Ethan Cole in Chapters One and Two: generated with Qwen3-TTS by the Qwen team (Apache License 2.0)
+Voice of Ethan Cole: generated with Qwen3-TTS by the Qwen team (Apache License 2.0)
 Voice of Noah in Chapters Three and Four: recorded for the game
-Voice of Ethan in Chapters Three to Five, voice of Noah in Chapter Five, and voices of Dr. Reiss, the woman and the tapes: generated with Chatterbox by Resemble AI (MIT License)
+Voice of Noah in Chapter Five, and voices of Dr. Reiss, the woman and the tapes: generated with Chatterbox by Resemble AI (MIT License)
 Acted speech used to guide the performances (not included in the game): CREMA-D, Cao et al. 2014, Open Database License 1.0
 Voices of the radio host and the voice in the mine: generated with Kokoro-82M (Apache License 2.0)
 Fonts: Old Standard TT, Alegreya Sans, UnifrakturCook, Reenie Beanie, IM Fell (SIL Open Font License 1.1);
