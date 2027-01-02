@@ -1,19 +1,20 @@
 {
- "version": "0.10.1",
+ "version": "0.10.2",
  "notes": [
-  "Things that were floating or sunk into the ground have been checked and corrected in every chapter.",
-  "Chapter 2: the brass tag is much easier to notice and to find. Ethan says he heard it fall, and it flashes in your light.",
-  "Chapter 3: clearer objectives.",
-  "New guide mark: press the objective key (Tab) to see where to go. It also appears by itself if you seem stuck. You can turn it off in Settings."
+  "AMD FSR 3.1 replaces FSR 2.2. It works on every graphics card.",
+  "The processor now finds out what is hidden behind rock and walls, so the graphics card has much less to draw.",
+  "Frame generation: smoother edges.",
+  "Saves now show how long you have played. This is only kept on your computer.",
+  "Noah in Chapters Three and Four is voiced by azizgameryt."
  ],
  "files": {
   "CREDITS.txt": {
-   "size": 1485,
-   "sha256": "a66acb5fc84ede9bd3922ef4238829f1a846840523d22d66f0bffe46919e68f2"
+   "size": 8018,
+   "sha256": "e98c29f8b8dcbfd9f5998f7adef5db98a42aba1bf24903765be28912bd0d7a18"
   },
   "README.txt": {
    "size": 868,
-   "sha256": "4da0f95e4cbb6658a98acf1cf29cec25960c7d1d4c207fbbc5cd9f9796bba7b9"
+   "sha256": "eb250ba948331205ec9343da788a9897ccc7dbd05f534b772bf14ff2a737ef95"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -91,6 +92,10 @@
    "size": 53845148,
    "sha256": "65c0e3be05b0b408f4ddfe702540961a6ff9437e93430db4df8002b762cfeba3"
   },
+  "Vein1887-data27.pck": {
+   "size": 11176240,
+   "sha256": "27aee634f98ef0a0cb092a05de8987e3629ccbf3258cc0042da1b850dfe503df"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -128,8 +133,8 @@
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9655408,
-   "sha256": "9cdff80b73cbf1f37122c8eb4f27a01f64eeaaec0d92ec027686856b9f8a325d"
+   "size": 10053172,
+   "sha256": "35ff978568a773bb0ef884e7fc80e4f11c2a5469791955deaed652e35e3ee07e"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
