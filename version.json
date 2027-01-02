@@ -1,9 +1,10 @@
 {
- "version": "0.10.0",
+ "version": "0.10.1",
  "notes": [
-  "Chapter Six, The Last Echo: the end of the Mimic. Continues straight from the last door of Chapter Five.",
-  "New in this chapter: dodge with Space, and call out with Q. Whatever is down there has to answer.",
-  "Both can be changed in Settings, and both work on a controller."
+  "Things that were floating or sunk into the ground have been checked and corrected in every chapter.",
+  "Chapter 2: the brass tag is much easier to notice and to find. Ethan says he heard it fall, and it flashes in your light.",
+  "Chapter 3: clearer objectives.",
+  "New guide mark: press the objective key (Tab) to see where to go. It also appears by itself if you seem stuck. You can turn it off in Settings."
  ],
  "files": {
   "CREDITS.txt": {
@@ -12,7 +13,7 @@
   },
   "README.txt": {
    "size": 868,
-   "sha256": "de2dac4dcb38978ab12b6c147b7b98cc8fc62e8e81052e5e673fa781088a7a4a"
+   "sha256": "4da0f95e4cbb6658a98acf1cf29cec25960c7d1d4c207fbbc5cd9f9796bba7b9"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -119,16 +120,16 @@
    "sha256": "dfbb35fdee40ba87516513488af15aca02562a186dc872fdc131742c7292eb15"
   },
   "Vein1887-voices2.pck": {
-   "size": 47361544,
-   "sha256": "2b7143865265b0366999a1bddaf7b9a36483fb3f3a2d257f2bac067df9e86302"
+   "size": 47425900,
+   "sha256": "bdbdf94b9f0a794480edbc50363abb84e31339b5e74d06a6dde85ebe2013722f"
   },
   "Vein1887.exe": {
    "size": 104544768,
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9611620,
-   "sha256": "68d6a1c0b00218e1057697d0469973ee91613680edd11a01bb7daa88f61abb56"
+   "size": 9655408,
+   "sha256": "9cdff80b73cbf1f37122c8eb4f27a01f64eeaaec0d92ec027686856b9f8a325d"
   },
   "Vein1887.x86_64": {
    "size": 75827976,

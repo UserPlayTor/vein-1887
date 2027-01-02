@@ -1,6 +1,6 @@
 # Vein 1887
 
-A first-person psychological horror game by **Umbrilogue**. Version 0.10.0: Chapters One to Six.
+A first-person psychological horror game by **Umbrilogue**. Version 0.10.1: Chapters One to Six.
 
 ## Download and play
 
