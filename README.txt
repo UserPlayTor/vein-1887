@@ -1,5 +1,5 @@
-VEIN 1887 - Chapters One to Five
-An original story by Umbrilogue        Version 0.9.7
+VEIN 1887 - Chapters One to Six
+An original story by Umbrilogue        Version 0.10.0
 
 HOW TO PLAY
 Unpack everything into one folder and keep the files together, then:

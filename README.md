@@ -1,6 +1,6 @@
 # Vein 1887
 
-A first-person psychological horror game by **Umbrilogue**. Version 0.9.7: Chapters One to Five.
+A first-person psychological horror game by **Umbrilogue**. Version 0.10.0: Chapters One to Six.
 
 ## Download and play
 
@@ -15,9 +15,11 @@ The first start takes a little longer. Best with headphones, in the dark.
 | --- | --- |
 | WASD / mouse | Move / look |
 | Shift | Run (in a hiding place: hold your breath) |
-| C | Crouch (Chapters Four and Five) |
+| C | Crouch (from Chapter Four on) |
 | G | Throw a bottle (Chapter Four) |
 | E or left click | Interact (hold when the ring appears) |
+| Q | Call out (Chapter Six) |
+| Space | Dodge (Chapter Six) |
 | F | Flashlight |
 | Tab / J | Objective / papers |
 | Esc | Pause |

@@ -1,18 +1,18 @@
 {
- "version": "0.9.7",
+ "version": "0.10.0",
  "notes": [
-  "Ethan's new voice is now in every chapter, and the thing that copies him copies the new one.",
-  "Chapter Two: the tunnels behind the records room no longer trap you. You can follow the voice either way round, and the door always opens.",
-  "New in 0.9.6: Noah's recorded voice, quiet psychological horror in Chapters One and Two, the flashlight hand, and no more gaps around the doors in Chapter Three."
+  "Chapter Six, The Last Echo: the end of the Mimic. Continues straight from the last door of Chapter Five.",
+  "New in this chapter: dodge with Space, and call out with Q. Whatever is down there has to answer.",
+  "Both can be changed in Settings, and both work on a controller."
  ],
  "files": {
   "CREDITS.txt": {
-   "size": 1409,
-   "sha256": "ae5f80ba9ae32296202643897d605bbb925352f5740ac7bc61a9b6dfb5740e23"
+   "size": 1485,
+   "sha256": "a66acb5fc84ede9bd3922ef4238829f1a846840523d22d66f0bffe46919e68f2"
   },
   "README.txt": {
    "size": 868,
-   "sha256": "1a6edff047bea9aa9cfe79c25d0d9e3328281d1d1ffecf6e52126d600028bb1d"
+   "sha256": "de2dac4dcb38978ab12b6c147b7b98cc8fc62e8e81052e5e673fa781088a7a4a"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -86,6 +86,10 @@
    "size": 195468,
    "sha256": "e25beb6d86f5a0c34196ccb8bf8ba092b148f099696dc0d5c9c3fa172c3728d3"
   },
+  "Vein1887-data26.pck": {
+   "size": 53845148,
+   "sha256": "65c0e3be05b0b408f4ddfe702540961a6ff9437e93430db4df8002b762cfeba3"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -115,16 +119,16 @@
    "sha256": "dfbb35fdee40ba87516513488af15aca02562a186dc872fdc131742c7292eb15"
   },
   "Vein1887-voices2.pck": {
-   "size": 43578176,
-   "sha256": "4d487e0030b9cb1bf68d118649abe906913ea54099eb76d98d4f8fac52dd3085"
+   "size": 47361544,
+   "sha256": "2b7143865265b0366999a1bddaf7b9a36483fb3f3a2d257f2bac067df9e86302"
   },
   "Vein1887.exe": {
    "size": 104544768,
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9378196,
-   "sha256": "3361ee4ee76e3de306485fd4cd79ada0f8980530722fe2ed2b846a902073d032"
+   "size": 9611620,
+   "sha256": "68d6a1c0b00218e1057697d0469973ee91613680edd11a01bb7daa88f61abb56"
   },
   "Vein1887.x86_64": {
    "size": 75827976,

@@ -7,6 +7,7 @@ Snabisch, pixelkitty, Gena Sealov, estevinho, LitmusDragon, NeoStrider, Pixels67
 CG Goldn, aryansihan2004 and others
 Voice of Ethan Cole: generated with Qwen3-TTS by the Qwen team (Apache License 2.0)
 Voice of Noah in Chapters Three and Four: recorded for the game
+Voice of Noah in Chapter Six: generated with Qwen3-TTS (Apache License 2.0)
 Voice of Noah in Chapter Five, and voices of Dr. Reiss, the woman and the tapes: generated with Chatterbox by Resemble AI (MIT License)
 Acted speech used to guide the performances (not included in the game): CREMA-D, Cao et al. 2014, Open Database License 1.0
 Voices of the radio host and the voice in the mine: generated with Kokoro-82M (Apache License 2.0)
