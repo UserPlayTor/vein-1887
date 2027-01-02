@@ -1,21 +1,20 @@
 {
- "version": "0.9.5",
+ "version": "0.9.6",
  "notes": [
-  "The creature in the mine moves in a completely new way: low on all fours, still, then suddenly fast, and up to its full height when it listens or takes hold of you.",
-  "Chapter Four: the cage scene is rebuilt, it can no longer get stuck on the way to you. Signs hang over the doors and the way to the cage, and your objective comes back by itself if you are lost.",
-  "Bolts slide back and move with their doors. Noah walks with you in Chapter Five and comes to fetch you if you stay behind.",
-  "Chapter Five: a ladder leads out of the flooded hole, and no hiding place puts you inside the wall any more.",
-  "Chapter One: the ending only starts in front of the mine, where you can see it.",
-  "Flickering walls and door frames where two surfaces lay on top of each other are fixed."
+  "Ethan has a new voice in Chapters One and Two. Chapters Three to Five follow.",
+  "Noah has a real, recorded voice in Chapters Three and Four.",
+  "Chapters One and Two are quieter and stranger: small things are not the way you left them. No jumpscares, no chases.",
+  "Ethan holds the flashlight properly, and lowers it when it is off.",
+  "Chapter Three: no more gaps around the doors."
  ],
  "files": {
   "CREDITS.txt": {
-   "size": 1366,
-   "sha256": "4906b19e135cc9ab20d4a1fdc657156799d1b90a73788b6db8a24a50a3774d06"
+   "size": 1475,
+   "sha256": "0ca8e3ff82650f40a7aa1e0830555c692f6148dff1fead5e80f052bbd2cde91d"
   },
   "README.txt": {
    "size": 868,
-   "sha256": "7db8ce8fd313f1b4e9afa21e908ae57f8789163bc0d6133e8eabdf7b123221c2"
+   "sha256": "4a05f3b4b79880e1039d66670aee223b96de1eaaeae0b5df9c32981afd313abe"
   },
   "Vein1887-data1.pck": {
    "size": 96099084,
@@ -81,6 +80,10 @@
    "size": 1438480,
    "sha256": "71912dbc38a27e6792dd955be2590692797c6e079e27a2c7bba04d012d849c20"
   },
+  "Vein1887-data24.pck": {
+   "size": 2098308,
+   "sha256": "b5f9cf5e5e2f82055d45828111334236507df3e359a8cf744fcb893e21666d91"
+  },
   "Vein1887-data3.pck": {
    "size": 84660272,
    "sha256": "d25b2b94a108fe01b0c5aab9c07e69202ace5f86e3736f72de328f4557f641d9"
@@ -110,16 +113,16 @@
    "sha256": "dfbb35fdee40ba87516513488af15aca02562a186dc872fdc131742c7292eb15"
   },
   "Vein1887-voices2.pck": {
-   "size": 27781740,
-   "sha256": "befeb10236faa6f01e795181fc44980dc7ebe4ea4fdc241f3638ef6e68765dca"
+   "size": 31630480,
+   "sha256": "f0271f33533b24a49ccb947bae64714233cf93e377d11ad9c41e0f7892de32be"
   },
   "Vein1887.exe": {
    "size": 104544768,
    "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb"
   },
   "Vein1887.pck": {
-   "size": 9363864,
-   "sha256": "20767252198a86353a01817d2d139ad114c96aac075f14d4a60f84fd01794795"
+   "size": 9377092,
+   "sha256": "d7a7d86df9662cd014228b5e75046420a2967e564ed43101b5e5133a72e34e93"
   },
   "Vein1887.x86_64": {
    "size": 75827976,
